@@ -1,0 +1,115 @@
+================================================================================
+                              MITARTH RAI
+           B.Tech — Computer Science & Information Technology (CSIT-B)
+                    REVA University, Bengaluru, Karnataka
+                             Batch: 2025 – 2029
+================================================================================
+
+  GitHub   : github.com/mitarth-rai
+  Email    : mitarth.rai@example.com
+  LinkedIn : linkedin.com/in/mitarth-rai
+  Location : Bengaluru, IN
+
+--------------------------------------------------------------------------------
+  ABOUT
+--------------------------------------------------------------------------------
+
+First-year Computer Science student at REVA University with a strong record of
+event management, community leadership, and applied programming. Proven ability
+to coordinate large-scale operations under pressure — from running convocations
+with thousands of attendees to shipping personal software projects on GitHub.
+Driven by a passion for building things that work, both in code and in the real
+world.
+
+--------------------------------------------------------------------------------
+  AT A GLANCE
+--------------------------------------------------------------------------------
+
+  4,000+  Attendees managed at a single event
+  2025    Enrolled, CSIT-B, REVA University
+  1       Public project on GitHub
+
+--------------------------------------------------------------------------------
+  EXPERIENCE & VOLUNTEERING
+--------------------------------------------------------------------------------
+
+  Student Council — Core Volunteer
+  REVA University, Bengaluru                                      2025 – Present
+  ............................................................................
+  Active member of the student council responsible for planning, coordinating,
+  and executing university-level events. Works across logistics, communication,
+  and on-ground management teams to ensure smooth delivery of both large-scale
+  and day-to-day campus activities.
+
+  Lead Volunteer — Interschool Convocation
+  Student Council · REVA University                                        2025
+  ............................................................................
+  Spearheaded volunteer operations for a large-scale interschool convocation
+  ceremony attended by over 4,000 participants including students, faculty, and
+  guests. Responsibilities spanned crowd management, inter-team coordination,
+  schedule adherence, and real-time problem resolution across the event floor.
+
+  >> Key achievement: Managed 4,000+ attendees end-to-end as lead volunteer.
+
+  Hackathon Participant
+  Various · REVA University & External                                     2025
+  ............................................................................
+  Participated in multiple hackathons, engaging in rapid problem-solving under
+  time constraints. Built functional prototypes and collaborated with cross-
+  disciplinary teams to pitch solutions within 24–48 hour windows.
+
+  Campus Activity Volunteer
+  Student Council · REVA University                               2025 – Present
+  ............................................................................
+  Regularly contributes to smaller campus activities — workshops, cultural
+  fests, orientation programmes, and departmental events — handling registration,
+  volunteer allocation, and attendee support.
+
+--------------------------------------------------------------------------------
+  PROJECTS
+--------------------------------------------------------------------------------
+
+  2D Graphics Editor                                    Language: C
+  Public repository · github.com/mitarth-rai
+  ............................................................................
+  A fully terminal-based 2D graphics editor built in C, rendering shapes onto a
+  40x80 ASCII canvas using only '*' and '_' characters.
+
+  Features:
+    - Circle     : drawn using the Midpoint Circle Algorithm (integer-only)
+    - Rectangle  : four connected lines (top, bottom, left, right edges)
+    - Line        : drawn using Bresenham's Line Algorithm (all angles)
+    - Triangle   : three lines connecting three user-defined vertices
+    - Add / Delete / Modify objects with a persistent in-memory object store
+    - Numbered row/column ruler for easy coordinate reference
+    - Up to 50 simultaneous objects on the canvas
+    - Full input validation; compiled clean with -Wall -Wextra, zero errors
+
+  Tags: ASCII canvas · Bresenham's line · Midpoint circle · 2D arrays ·
+        Object management · Standard C / GCC
+
+--------------------------------------------------------------------------------
+  SKILLS
+--------------------------------------------------------------------------------
+
+  Technical
+    C Programming, Data Structures, Algorithm Design, Git & GitHub,
+    Rapid Prototyping
+
+  Management & Leadership
+    Event Management, Team Coordination, Volunteer Leadership,
+    Problem Solving, Communication
+
+--------------------------------------------------------------------------------
+  EDUCATION
+--------------------------------------------------------------------------------
+
+  B.Tech — Computer Science & Information Technology (CSIT-B)
+  REVA University · Bengaluru, Karnataka                          2025 – 2029
+  ............................................................................
+  Currently in the first year. Coursework includes Advanced C Programming,
+  Data Structures, Mathematics, and a Gen AI-integrated programming lab.
+
+================================================================================
+                        End of Resume — Mitarth Rai
+================================================================================
